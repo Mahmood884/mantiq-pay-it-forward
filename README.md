@@ -1,26 +1,28 @@
-# كيف تفحص أي خبر في خمس دقائق
+# How to Check Any Claim in Five Minutes · كيف تفحص أي خبر في خمس دقائق
 
-ورقة عمل عربية مجانية: طريقة واحدة للحكم على الادعاءات — بلا مصطلحات، مع أمثلة حقيقية.
+A free worksheet — in Arabic and English — for judging claims the same way, without jargon.
 
-**المشكلة:** أخطر المعلومات ليست الكاذبة، بل **الصحيحة التي تُقرأ خطأً**.
+**العربية:** [HOW-TO.md](HOW-TO.md) · **English:** [HOW-TO.en.md](HOW-TO.en.md)
 
-## المحتوى
+---
 
-- الخطوات الخمس لفحص أي ادعاء
-- وسم الأدلة: `VERIFIED` · `OBSERVED` · `INFERRED` · `UNKNOWN`
-- ثلاث مغالطات تكفي معظم الحالات
-- قائمة فحص قابلة للطباعة
+## The Problem · المشكلة
 
-📄 **[اقرأ الورقة كاملة: HOW-TO.md](HOW-TO.md)**
+The most dangerous information isn't the false kind — it's **the true kind that gets read wrong**.
+أخطر المعلومات ليست الكاذبة، بل **الصحيحة التي تُقرأ خطأً**.
 
-## لماذا؟
+## Contents · المحتوى
 
-لأن الفرق بين «أظن» و«أعلم» هو **طريقة**، لا ذكاء. وهذه الطريقة تُتعلّم.
+- The five steps · الخطوات الخمس
+- Evidence labels: `VERIFIED` · `OBSERVED` · `INFERRED` · `UNKNOWN`
+- Three fallacies that cover most cases · ثلاث مغالطات تكفي
+- A printable checklist · قائمة فحص للطباعة
 
-## المساهمة
+## Contribute · المساهمة
 
-افتح Issue أو Pull Request بأمثلة جديدة — أو انسخها ووزّعها كما تشاء.
+Open an Issue or Pull Request with new examples — or copy this and hand it out.
+افتح Issue أو PR بأمثلة جديدة — أو انسخها ووزّعها.
 
-## الرخصة
+## License
 
-[CC BY 4.0](LICENSE) — استخدمها، عدّلها، علّمها، بشرط ذكر المصدر.
+[CC BY 4.0](LICENSE) — use it, adapt it, teach it, with attribution.
