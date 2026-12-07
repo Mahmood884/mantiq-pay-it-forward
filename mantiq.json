@@ -1,0 +1,37 @@
+{
+  "name": "mantiq-logical-reasoning",
+  "version": "1.0.0",
+  "description": "Evaluate claims, arguments and causal links before concluding.",
+  "source": "Al-Mantiq (Al-Muzaffar) + HOW-TO.en.md",
+  "steps": [
+    { "id": 1, "title": "Separate description from judgment", "ask": "What is the picture, and what is the judgment?", "out": "picture | judgment" },
+    { "id": 2, "title": "Decompose the premises", "ask": "What must be true for the conclusion to follow?", "out": "premises[]" },
+    { "id": 3, "title": "Test the link", "ask": "Do the premises force the conclusion or merely suggest it?", "out": "forces | suggests | none" },
+    { "id": 4, "title": "Search for the counter-cause", "ask": "What would weaken or disprove this if true?", "out": "counter_cause + survives?" },
+    { "id": 5, "title": "Separate attribution from inference", "ask": "What did the source say vs. what did I conclude?", "out": "said[] | concluded" },
+    { "id": 6, "title": "Grade and falsify", "ask": "What verdict, and what would overturn it?", "out": "verdict + falsifier" },
+    { "id": 7, "title": "Audit quantitative claims", "ask": "Sample? Period? Cost/scope?", "out": "sample | period | scope" }
+  ],
+  "verdicts": ["necessary", "probable", "unsupported"],
+  "evidenceTiers": {
+    "VERIFIED": "checked directly against primary data, code, files or experiment",
+    "OBSERVED": "reported by a trusted source or tool; not independently re-checked",
+    "INFERRED": "logically derived from other premises",
+    "UNKNOWN": "no supporting evidence"
+  },
+  "limits": [
+    "checks the link, not the truth of the premises",
+    "cannot settle value questions",
+    "does not replace domain expertise"
+  ],
+  "loopBreaker": "If two or three rounds produce no new information, change the approach, not the wording.",
+  "checklist": [
+    "picture separated from judgment",
+    "premises written explicitly",
+    "link tested as necessity vs suggestion",
+    "counter-cause named with outcome",
+    "attribution separated",
+    "verdict + falsifier stated",
+    "quantitative claims have sample, period, scope"
+  ]
+}
