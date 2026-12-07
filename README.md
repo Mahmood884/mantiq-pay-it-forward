@@ -4,6 +4,8 @@ A free worksheet — in Arabic and English — for judging claims the same way, 
 
 **العربية:** [HOW-TO.md](HOW-TO.md) · **English:** [HOW-TO.en.md](HOW-TO.en.md)
 
+**For AI agents:** [SKILL.md](SKILL.md) — a ready-to-load reasoning skill (frontmatter + steps + evidence tiers + limits).
+
 ---
 
 ## The Problem · المشكلة
